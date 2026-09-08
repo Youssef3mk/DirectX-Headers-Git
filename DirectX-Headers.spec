@@ -13,7 +13,7 @@ Version:        1.619.5
 Release:        1%{?dist}
 Summary:        Official Direct3D 12 headers
 
-%global commit ee479f0bd5f7b884f202bcf0c3f076cc050dd256
+%global commit 505594c6e8d8369d94a3bc31162823daef013467
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 
 License:        MIT
