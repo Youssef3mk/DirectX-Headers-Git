@@ -9,11 +9,11 @@
 %define _lto_cflags %{nil}
 
 Name:           DirectX-Headers
-Version:        1.620.1
+Version:        1.620.2
 Release:        1%{?dist}
 Summary:        Official Direct3D 12 headers
 
-%global commit 75edcf75f4c0942dd0d39e75fdc5c42ca6f285fd
+%global commit 61c7718954ec73dbdd43c723240fe1a0452a3724
 %global shortcommit %(c=%{commit}; echo ${c:0:7})
 
 License:        MIT
